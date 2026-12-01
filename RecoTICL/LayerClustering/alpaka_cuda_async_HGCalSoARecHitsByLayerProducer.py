@@ -1,11 +1,8 @@
 import FWCore.ParameterSet.Config as cms
 
-def HGCalSoARecHitsLayerClustersProducer_alpaka(*args, **kwargs):
-  mod = cms.EDProducer('HGCalSoARecHitsLayerClustersProducer@alpaka',
-    hgcalRecHitsSoA = cms.InputTag('TO BE DEFINED'),
-    deltac = cms.float(1.3),
-    kappa = cms.float(9),
-    outlierDeltaFactor = cms.float(2),
+def alpaka_cuda_async_HGCalSoARecHitsByLayerProducer(*args, **kwargs):
+  mod = cms.EDProducer('alpaka_cuda_async::HGCalSoARecHitsByLayerProducer',
+    recHits = cms.InputTag('hgcalSoARecHits'),
     mightGet = cms.optional.untracked.vstring,
     alpaka = cms.untracked.PSet(
       backend = cms.untracked.string(''),

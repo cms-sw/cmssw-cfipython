@@ -1,0 +1,5 @@
+import FWCore.ParameterSet.Config as cms
+
+from .HGCalCLUEsteringLayerClustersProducer_alpaka import HGCalCLUEsteringLayerClustersProducer_alpaka
+
+hgCalCLUEsteringLayerClustersProducer = HGCalCLUEsteringLayerClustersProducer_alpaka()

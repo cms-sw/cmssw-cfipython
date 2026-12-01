@@ -6,6 +6,8 @@ def alpaka_serial_sync_HGCalSoALayerClustersProducer(*args, **kwargs):
     hgcalRecHitsSoA = cms.InputTag('TO BE DEFINED'),
     thresholdW0 = cms.float(2.9),
     positionDeltaRho2 = cms.float(1.69),
+    detector = cms.string('EE'),
+    nHitsTime = cms.uint32(3),
     mightGet = cms.optional.untracked.vstring,
     alpaka = cms.untracked.PSet(
       backend = cms.untracked.string(''),

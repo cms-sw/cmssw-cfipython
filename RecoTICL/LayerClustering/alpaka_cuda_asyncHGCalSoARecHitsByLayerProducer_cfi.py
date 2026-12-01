@@ -1,0 +1,5 @@
+import FWCore.ParameterSet.Config as cms
+
+from .alpaka_cuda_async_HGCalSoARecHitsByLayerProducer import alpaka_cuda_async_HGCalSoARecHitsByLayerProducer
+
+alpaka_cuda_asyncHGCalSoARecHitsByLayerProducer = alpaka_cuda_async_HGCalSoARecHitsByLayerProducer()

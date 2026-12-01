@@ -1,0 +1,5 @@
+import FWCore.ParameterSet.Config as cms
+
+from .alpaka_serial_sync_HGCalCLUEsteringLayerClustersProducer import alpaka_serial_sync_HGCalCLUEsteringLayerClustersProducer
+
+alpaka_serial_syncHGCalCLUEsteringLayerClustersProducer = alpaka_serial_sync_HGCalCLUEsteringLayerClustersProducer()

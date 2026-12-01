@@ -10,6 +10,17 @@ def alpaka_serial_sync_HGCalSoARecHitsProducer(*args, **kwargs):
     thicknessCorrection = cms.required.vfloat,
     noises = cms.required.vfloat,
     dEdXweights = cms.required.vfloat,
+    noiseMip = cms.PSet(
+      scaleByDose = cms.bool(False),
+      scaleByDoseAlgo = cms.uint32(0),
+      scaleByDoseFactor = cms.double(1),
+      doseMap = cms.string(''),
+      sipmMap = cms.string(''),
+      referenceIdark = cms.double(-1),
+      referenceXtalk = cms.double(-1),
+      noise_MIP = cms.double(0.01)
+    ),
+    sciThicknessCorrection = cms.double(1),
     ecut = cms.float(3),
     mightGet = cms.optional.untracked.vstring,
     alpaka = cms.untracked.PSet(

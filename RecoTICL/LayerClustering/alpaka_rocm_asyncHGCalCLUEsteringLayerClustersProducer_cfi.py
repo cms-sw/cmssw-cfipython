@@ -1,0 +1,5 @@
+import FWCore.ParameterSet.Config as cms
+
+from .alpaka_rocm_async_HGCalCLUEsteringLayerClustersProducer import alpaka_rocm_async_HGCalCLUEsteringLayerClustersProducer
+
+alpaka_rocm_asyncHGCalCLUEsteringLayerClustersProducer = alpaka_rocm_async_HGCalCLUEsteringLayerClustersProducer()
