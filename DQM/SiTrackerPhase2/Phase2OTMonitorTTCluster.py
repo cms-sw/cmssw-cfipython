@@ -129,33 +129,33 @@ def Phase2OTMonitorTTCluster(*args, **kwargs):
       xmin = cms.double(0),
       xmax = cms.double(300000)
     ),
-    NClustersByWheel = cms.PSet(
+    NClustersByDDisk = cms.PSet(
       switch = cms.bool(True),
-      name = cms.string('Num_L1Clusters_Wheels'),
-      title = cms.string('Number of L1Clusters in {} by wheel;Wheel;Number of clusters'),
-      NxBins = cms.int32(6),
+      name = cms.string('Num_L1Clusters_By_DDisk'),
+      title = cms.string('Number of L1Clusters in {} by DDisk;Double Disk;Number of clusters'),
+      NxBins = cms.int32(5),
       xmin = cms.double(0.5),
-      xmax = cms.double(6.5)
+      xmax = cms.double(5.5)
     ),
-    NClustersIMemByWheel = cms.PSet(
+    NClustersIMemByDDisk = cms.PSet(
       switch = cms.bool(True),
-      name = cms.string('Num_L1Clusters_Wheels_IMem'),
-      title = cms.string('Number of L1Clusters in inner member of modules in {} by wheel;Wheel;Number of clusters'),
-      NxBins = cms.int32(6),
+      name = cms.string('Num_L1Clusters_IMem_By_DDisk'),
+      title = cms.string('Number of L1Clusters in inner member of modules in {} by DDisk;Double Disk;Number of clusters'),
+      NxBins = cms.int32(5),
       xmin = cms.double(0.5),
-      xmax = cms.double(6.5)
+      xmax = cms.double(5.5)
     ),
-    NClustersOMemByWheel = cms.PSet(
+    NClustersOMemByDDisk = cms.PSet(
       switch = cms.bool(True),
-      name = cms.string('Num_L1Clusters_Wheels_OMem'),
-      title = cms.string('Number of L1Clusters in outer member of modules in {} by wheel;Wheel;Number of clusters'),
-      NxBins = cms.int32(6),
+      name = cms.string('Num_L1Clusters_OMem_By_DDisk'),
+      title = cms.string('Number of L1Clusters in outer member of modules in {} by DDisk;Double Disk;Number of clusters'),
+      NxBins = cms.int32(5),
       xmin = cms.double(0.5),
-      xmax = cms.double(6.5)
+      xmax = cms.double(5.5)
     ),
     NClustersByRing = cms.PSet(
       switch = cms.bool(True),
-      name = cms.string('Num_L1Clusters_Rings'),
+      name = cms.string('Num_L1Clusters_By_Ring'),
       title = cms.string('Number of L1Clusters in {} by ring;Ring;Number of clusters'),
       NxBins = cms.int32(16),
       xmin = cms.double(0.5),
@@ -163,7 +163,7 @@ def Phase2OTMonitorTTCluster(*args, **kwargs):
     ),
     NClustersIMemByRing = cms.PSet(
       switch = cms.bool(True),
-      name = cms.string('Num_L1Clusters_Rings_IMem'),
+      name = cms.string('Num_L1Clusters_IMem_By_Ring'),
       title = cms.string('Number of L1Clusters in inner member of modules in {} by ring;Ring;Number of clusters'),
       NxBins = cms.int32(16),
       xmin = cms.double(0.5),
@@ -171,7 +171,7 @@ def Phase2OTMonitorTTCluster(*args, **kwargs):
     ),
     NClustersOMemByRing = cms.PSet(
       switch = cms.bool(True),
-      name = cms.string('Num_L1Clusters_Rings_OMem'),
+      name = cms.string('Num_L1Clusters_OMem_By_Ring'),
       title = cms.string('Number of L1Clusters in outer member of modules in {} by ring;Ring;Number of clusters'),
       NxBins = cms.int32(16),
       xmin = cms.double(0.5),

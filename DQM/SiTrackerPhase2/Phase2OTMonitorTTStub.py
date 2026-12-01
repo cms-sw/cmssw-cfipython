@@ -431,17 +431,17 @@ def Phase2OTMonitorTTStub(*args, **kwargs):
       xmin = cms.double(0),
       xmax = cms.double(50000)
     ),
-    NStubsByWheel = cms.PSet(
+    NStubsByDDisk = cms.PSet(
       switch = cms.bool(True),
-      name = cms.string('Num_L1Stubs_Wheels'),
-      title = cms.string('Number of L1Stubs in {} by wheel;Wheel;Number of stubs'),
-      NxBins = cms.int32(6),
+      name = cms.string('Num_L1Stubs_By_DDisk'),
+      title = cms.string('Number of L1Stubs in {} by DDisk;Double Disk;Number of stubs'),
+      NxBins = cms.int32(5),
       xmin = cms.double(0.5),
-      xmax = cms.double(6.5)
+      xmax = cms.double(5.5)
     ),
     NStubsByRing = cms.PSet(
       switch = cms.bool(True),
-      name = cms.string('Num_L1Stubs_Rings'),
+      name = cms.string('Num_L1Stubs_By_Ring'),
       title = cms.string('Number of L1Stubs in {} by ring;Ring;Number of stubs'),
       NxBins = cms.int32(16),
       xmin = cms.double(0.5),
@@ -458,10 +458,10 @@ def Phase2OTMonitorTTStub(*args, **kwargs):
       ymin = cms.double(-10.75),
       ymax = cms.double(10.75)
     ),
-    StubWidthByWheel = cms.PSet(
+    StubWidthByDDisk = cms.PSet(
       switch = cms.bool(True),
-      name = cms.string('L1Stub_Width_By_Wheel'),
-      title = cms.string('L1Stub width in {} by wheel;Wheel;Displacement - Offset'),
+      name = cms.string('L1Stub_Width_By_DDisk'),
+      title = cms.string('L1Stub width in {} by DDisk;Double Disk;Displacement - Offset'),
       NxBins = cms.int32(5),
       xmin = cms.double(0.5),
       xmax = cms.double(5.5),
@@ -480,10 +480,10 @@ def Phase2OTMonitorTTStub(*args, **kwargs):
       ymin = cms.double(-10.75),
       ymax = cms.double(10.75)
     ),
-    StubOffsetByWheel = cms.PSet(
+    StubOffsetByDDisk = cms.PSet(
       switch = cms.bool(True),
-      name = cms.string('L1Stub_Offset_By_Wheel'),
-      title = cms.string('L1Stub offset in {} by wheel;Wheel;Trigger Offset'),
+      name = cms.string('L1Stub_Offset_By_DDisk'),
+      title = cms.string('L1Stub offset in {} by DDisk;Double Disk;Trigger Offset'),
       NxBins = cms.int32(5),
       xmin = cms.double(0.5),
       xmax = cms.double(5.5),
