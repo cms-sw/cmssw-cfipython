@@ -4,14 +4,20 @@ def hgcal_HGCalAlgoBasedAgeingCondProducer_alpaka(*args, **kwargs):
   mod = cms.ESProducer('hgcal::HGCalAlgoBasedAgeingCondProducer@alpaka',
     denseIndexer = cms.ESInputTag('', ''),
     cellMappingSource = cms.ESInputTag('', ''),
-    doseMapURL = cms.required.FileInPath,
+    doseMapURL = cms.required.string,
     doseMapAlgo = cms.required.uint32,
     scaleByDoseFactor = cms.required.double,
-    ileakParam = cms.required.vdouble,
-    cceParams = cms.PSet(
-      cceParam120 = cms.required.vdouble,
-      cceParam200 = cms.required.vdouble,
-      cceParam300 = cms.required.vdouble
+    si = cms.PSet(
+      ileakParam = cms.required.vdouble,
+      cceParams = cms.PSet(
+        cceParam120 = cms.required.vdouble,
+        cceParam200 = cms.required.vdouble,
+        cceParam300 = cms.required.vdouble
+      )
+    ),
+    sipm = cms.PSet(
+      refIdark = cms.required.double,
+      refXtalk = cms.required.double
     ),
     appendToDataLabel = cms.string(''),
     alpaka = cms.untracked.PSet(

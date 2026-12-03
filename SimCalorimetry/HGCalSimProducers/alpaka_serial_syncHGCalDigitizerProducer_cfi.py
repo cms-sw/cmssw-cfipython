@@ -1,0 +1,5 @@
+import FWCore.ParameterSet.Config as cms
+
+from .alpaka_serial_sync_HGCalDigitizerProducer import alpaka_serial_sync_HGCalDigitizerProducer
+
+alpaka_serial_syncHGCalDigitizerProducer = alpaka_serial_sync_HGCalDigitizerProducer()

@@ -1,0 +1,5 @@
+import FWCore.ParameterSet.Config as cms
+
+from .TruthBranchGsfTrackAssociatorsProducer import TruthBranchGsfTrackAssociatorsProducer
+
+truthBranchGsfTrackAssociators = TruthBranchGsfTrackAssociatorsProducer()

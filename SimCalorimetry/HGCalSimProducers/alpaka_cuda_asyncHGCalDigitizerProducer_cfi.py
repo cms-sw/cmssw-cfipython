@@ -1,0 +1,5 @@
+import FWCore.ParameterSet.Config as cms
+
+from .alpaka_cuda_async_HGCalDigitizerProducer import alpaka_cuda_async_HGCalDigitizerProducer
+
+alpaka_cuda_asyncHGCalDigitizerProducer = alpaka_cuda_async_HGCalDigitizerProducer()

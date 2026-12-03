@@ -1,0 +1,5 @@
+import FWCore.ParameterSet.Config as cms
+
+from .alpaka_cuda_async_HGCalSimHitAccumulator import alpaka_cuda_async_HGCalSimHitAccumulator
+
+alpaka_cuda_asyncHGCalSimHitAccumulator = alpaka_cuda_async_HGCalSimHitAccumulator()
