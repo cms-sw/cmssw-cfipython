@@ -3,10 +3,10 @@ import FWCore.ParameterSet.Config as cms
 def HLTHtMhtFilter(*args, **kwargs):
   mod = cms.EDFilter('HLTHtMhtFilter',
     saveTags = cms.bool(True),
-    htLabels = cms.VInputTag('hltHtMhtProducer'),
     mhtLabels = cms.VInputTag('hltHtMhtProducer'),
-    minHt = cms.vdouble(250),
     minMht = cms.vdouble(70),
+    htLabels = cms.VInputTag(),
+    minHt = cms.vdouble(),
     mightGet = cms.optional.untracked.vstring
   )
   for a in args:

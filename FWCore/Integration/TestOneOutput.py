@@ -16,8 +16,6 @@ def TestOneOutput(*args, **kwargs):
     expectedTopCacheIndices2 = cms.untracked.vuint32(),
     expectedProcessNamesAtWrite = cms.untracked.vstring(),
     expectedWriteProcessBlockTransitions = cms.untracked.int32(-1),
-    requireNullTTreesInFileBlock = cms.untracked.bool(False),
-    testTTreesInFileBlock = cms.untracked.bool(False),
     expectedCacheIndexSize = cms.untracked.vuint32(),
     expectedProcessesInFirstFile = cms.untracked.uint32(0),
     expectedCacheIndexVectorsPerFile = cms.untracked.vuint32(),
