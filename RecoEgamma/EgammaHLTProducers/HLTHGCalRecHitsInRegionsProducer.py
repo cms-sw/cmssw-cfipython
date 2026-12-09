@@ -24,6 +24,7 @@ def HLTHGCalRecHitsInRegionsProducer(*args, **kwargs):
         inputColl = cms.required.InputTag
       )
     ),
+    ticlGeom = cms.ESInputTag('', ''),
     mightGet = cms.optional.untracked.vstring
   )
   for a in args:

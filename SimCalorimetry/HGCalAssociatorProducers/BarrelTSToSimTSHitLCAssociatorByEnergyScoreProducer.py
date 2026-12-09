@@ -2,6 +2,7 @@ import FWCore.ParameterSet.Config as cms
 
 def BarrelTSToSimTSHitLCAssociatorByEnergyScoreProducer(*args, **kwargs):
   mod = cms.EDProducer('BarrelTSToSimTSHitLCAssociatorByEnergyScoreProducer',
+    ticlGeom = cms.ESInputTag('', ''),
     hitMapTag = cms.InputTag('recHitMapProducer', 'barrelRecHitMap'),
     hits = cms.VInputTag(
       'particleFlowRecHitECAL',

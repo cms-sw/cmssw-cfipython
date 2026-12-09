@@ -2,6 +2,7 @@ import FWCore.ParameterSet.Config as cms
 
 def TracksterLinksProducer(*args, **kwargs):
   mod = cms.EDProducer('TracksterLinksProducer',
+    ticlGeom = cms.ESInputTag('', ''),
     pluginInferenceAlgoTracksterInferenceByDNN = cms.PSet(
       algo_verbosity = cms.int32(0),
       onnxPIDModelPath = cms.string(''),

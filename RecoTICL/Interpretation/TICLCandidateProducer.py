@@ -2,6 +2,7 @@ import FWCore.ParameterSet.Config as cms
 
 def TICLCandidateProducer(*args, **kwargs):
   mod = cms.EDProducer('TICLCandidateProducer',
+    ticlGeom = cms.ESInputTag('', ''),
     muonInterpretationDescPSet = cms.PSet(
       delta_tk_ts = cms.double(0.1),
       mip_energy_max = cms.double(10),

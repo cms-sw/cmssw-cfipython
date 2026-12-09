@@ -2,6 +2,8 @@ import FWCore.ParameterSet.Config as cms
 
 def TrackstersProducer(*args, **kwargs):
   mod = cms.EDProducer('TrackstersProducer',
+    ticlGeom = cms.ESInputTag('', ''),
+    ticlGeomWithBarrel = cms.ESInputTag('', 'withBarrel'),
     detector = cms.string('HGCAL'),
     layer_clusters = cms.InputTag('hgcalMergeLayerClusters'),
     filtered_mask = cms.InputTag('filteredLayerClusters', 'iterationLabelGoesHere'),

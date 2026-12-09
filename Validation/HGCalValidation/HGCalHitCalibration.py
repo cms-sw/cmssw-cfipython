@@ -2,6 +2,7 @@ import FWCore.ParameterSet.Config as cms
 
 def HGCalHitCalibration(*args, **kwargs):
   mod = cms.EDProducer('HGCalHitCalibration',
+    ticlGeom = cms.ESInputTag('', ''),
     debug = cms.int32(0),
     rawRecHits = cms.bool(True),
     folder = cms.string('HGCalHitCalibration'),

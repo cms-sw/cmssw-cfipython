@@ -8,6 +8,7 @@ def alpaka_serial_sync_HGCalCLUEsteringLayerClustersProducer(*args, **kwargs):
     kappa = cms.float(9),
     outlierDeltaFactor = cms.float(2),
     extremesFromGeometry = cms.bool(False),
+    ticlGeom = cms.ESInputTag('', ''),
     mightGet = cms.optional.untracked.vstring,
     alpaka = cms.untracked.PSet(
       backend = cms.untracked.string(''),

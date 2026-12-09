@@ -2,6 +2,7 @@ import FWCore.ParameterSet.Config as cms
 
 def BarrelLayerClusterProducer(*args, **kwargs):
   mod = cms.EDProducer('BarrelLayerClusterProducer',
+    ticlGeom = cms.ESInputTag('', 'withBarrel'),
     plugin = cms.PSet(
       outlierDeltaFactor = cms.double(2),
       kappa = cms.double(1.34),

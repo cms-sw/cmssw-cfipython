@@ -2,6 +2,7 @@ import FWCore.ParameterSet.Config as cms
 
 def HGCalSoARecHitsProducer_alpaka(*args, **kwargs):
   mod = cms.EDProducer('HGCalSoARecHitsProducer@alpaka',
+    ticlGeom = cms.ESInputTag('', ''),
     detector = cms.string('EE'),
     recHits = cms.InputTag('HGCalRecHit', 'HGCEERecHits'),
     maxNumberOfThickIndices = cms.uint32(6),

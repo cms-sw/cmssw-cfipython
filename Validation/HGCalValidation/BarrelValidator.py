@@ -2,6 +2,7 @@ import FWCore.ParameterSet.Config as cms
 
 def BarrelValidator(*args, **kwargs):
   mod = cms.EDProducer('BarrelValidator',
+    ticlGeom = cms.ESInputTag('', ''),
     ptMinCP = cms.double(0.5),
     ptMaxCP = cms.double(300),
     minRapidityCP = cms.double(-3.1),

@@ -2,6 +2,7 @@ import FWCore.ParameterSet.Config as cms
 
 def EgammaHLTHGCalIDVarProducer(*args, **kwargs):
   mod = cms.EDProducer('EgammaHLTHGCalIDVarProducer',
+    ticlGeom = cms.ESInputTag('', ''),
     recoEcalCandidateProducer = cms.InputTag('hltL1SeededRecoEcalCandidate'),
     hgcalRecHits = cms.InputTag('hgcalRecHits'),
     layerClusters = cms.InputTag('layerClusters'),

@@ -2,6 +2,7 @@ import FWCore.ParameterSet.Config as cms
 
 def SimTrackstersProducer(*args, **kwargs):
   mod = cms.EDProducer('SimTrackstersProducer',
+    ticlGeom = cms.ESInputTag('', ''),
     detector = cms.string('HGCAL'),
     computeLocalTime = cms.bool(True),
     layer_clusters = cms.InputTag('hgcalMergeLayerClusters'),

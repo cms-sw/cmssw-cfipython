@@ -2,6 +2,7 @@ import FWCore.ParameterSet.Config as cms
 
 def HGCalTSToSimTSHitLCAssociatorByEnergyScoreProducer(*args, **kwargs):
   mod = cms.EDProducer('HGCalTSToSimTSHitLCAssociatorByEnergyScoreProducer',
+    ticlGeom = cms.ESInputTag('', ''),
     hitMapTag = cms.InputTag('recHitMapProducer', 'hgcalRecHitMap'),
     hits = cms.VInputTag(
       'HGCalRecHit:HGCEERecHits',

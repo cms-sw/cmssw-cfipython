@@ -2,6 +2,7 @@ import FWCore.ParameterSet.Config as cms
 
 def FilteredLayerClustersProducer(*args, **kwargs):
   mod = cms.EDProducer('FilteredLayerClustersProducer',
+    ticlGeom = cms.ESInputTag('', ''),
     LayerClusters = cms.InputTag('hgcalMergeLayerClusters'),
     LayerClustersInputMask = cms.InputTag('hgcalMergeLayerClusters', 'InitialLayerClustersMask'),
     iteration_label = cms.string('iterationLabelGoesHere'),
