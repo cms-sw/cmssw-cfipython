@@ -1,7 +1,8 @@
 import FWCore.ParameterSet.Config as cms
 
-def PFCaloGPUComparisonTask(*args, **kwargs):
-  mod = cms.EDProducer('PFCaloGPUComparisonTask',
+def BitStreamToRawProducer(*args, **kwargs):
+  mod = cms.EDProducer('BitStreamToRawProducer',
+    Phase2ITChipBitStream = cms.InputTag('PixelQCoreProducer'),
     mightGet = cms.optional.untracked.vstring
   )
   for a in args:

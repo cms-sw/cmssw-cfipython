@@ -1,7 +1,7 @@
 import FWCore.ParameterSet.Config as cms
 
-def Phase2ITQCoreProducer(*args, **kwargs):
-  mod = cms.EDProducer('Phase2ITQCoreProducer',
+def RawToClusterProducer(*args, **kwargs):
+  mod = cms.EDProducer('RawToClusterProducer',
     mightGet = cms.optional.untracked.vstring
   )
   for a in args:

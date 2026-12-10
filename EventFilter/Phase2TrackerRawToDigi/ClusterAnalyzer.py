@@ -1,7 +1,7 @@
 import FWCore.ParameterSet.Config as cms
 
-def Phase2TrackerDigiProducer(*args, **kwargs):
-  mod = cms.EDProducer('Phase2TrackerDigiProducer',
+def ClusterAnalyzer(*args, **kwargs):
+  mod = cms.EDAnalyzer('ClusterAnalyzer',
     mightGet = cms.optional.untracked.vstring
   )
   for a in args:

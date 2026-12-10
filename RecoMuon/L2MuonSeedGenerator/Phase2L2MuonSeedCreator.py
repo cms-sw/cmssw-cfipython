@@ -3,10 +3,10 @@ import FWCore.ParameterSet.Config as cms
 def Phase2L2MuonSeedCreator(*args, **kwargs):
   mod = cms.EDProducer('Phase2L2MuonSeedCreator',
     inputObjects = cms.InputTag('l1tTkMuonsGmt'),
+    l1TkMuonStubs = cms.InputTag('l1tStubsGmt', 'tps'),
     cscRecSegmentLabel = cms.InputTag('hltCscSegments'),
     dtRecSegmentLabel = cms.InputTag('hltDt4DSegments'),
-    minPL1Tk = cms.double(3.5),
-    maxPL1Tk = cms.double(200),
+    minL1pT = cms.double(0),
     stubMatchDPhi = cms.double(0.05),
     stubMatchDTheta = cms.double(0.1),
     extrapolationWindowClose = cms.double(0.1),

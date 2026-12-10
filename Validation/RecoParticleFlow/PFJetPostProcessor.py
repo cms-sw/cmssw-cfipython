@@ -1,7 +1,7 @@
 import FWCore.ParameterSet.Config as cms
 
-def Phase2TrackerFEDTestAnalyzer(*args, **kwargs):
-  mod = cms.EDAnalyzer('Phase2TrackerFEDTestAnalyzer',
+def PFJetPostProcessor(*args, **kwargs):
+  mod = cms.EDProducer('PFJetPostProcessor',
     mightGet = cms.optional.untracked.vstring
   )
   for a in args:

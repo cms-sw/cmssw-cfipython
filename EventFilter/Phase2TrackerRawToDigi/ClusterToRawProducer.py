@@ -1,7 +1,7 @@
 import FWCore.ParameterSet.Config as cms
 
-def PFJetAnalyzerDQM(*args, **kwargs):
-  mod = cms.EDProducer('PFJetAnalyzerDQM',
+def ClusterToRawProducer(*args, **kwargs):
+  mod = cms.EDProducer('ClusterToRawProducer',
     mightGet = cms.optional.untracked.vstring
   )
   for a in args:

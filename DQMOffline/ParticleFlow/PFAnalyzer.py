@@ -4,11 +4,11 @@ def PFAnalyzer(*args, **kwargs):
   mod = cms.EDProducer('PFAnalyzer',
     puppiWeight = cms.InputTag('puppi'),
     runNumber = cms.uint32(0),
-    isMiniAOD = cms.bool(True),
+    folder = cms.string('ParticleFlow'),
     pfCandidates = cms.InputTag('particleFlow'),
     pfJetCollection = cms.InputTag('ak4PFJets'),
-    TriggerResultsLabel = cms.InputTag('TriggerResults', '', 'HLT'),
     eventSelection = cms.string('nocut'),
+    TriggerResultsLabel = cms.InputTag('TriggerResults', '', 'HLT'),
     TriggerNames = cms.vstring(),
     PVCollection = cms.InputTag('offlinePrimaryVertices'),
     pfAnalysis = cms.PSet(

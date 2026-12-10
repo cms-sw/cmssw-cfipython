@@ -1,7 +1,7 @@
 import FWCore.ParameterSet.Config as cms
 
-def Phase2TrackerCommissioningDigiProducer(*args, **kwargs):
-  mod = cms.EDProducer('Phase2TrackerCommissioningDigiProducer',
+def PFJetAnalyzer(*args, **kwargs):
+  mod = cms.EDProducer('PFJetAnalyzer',
     mightGet = cms.optional.untracked.vstring
   )
   for a in args:
