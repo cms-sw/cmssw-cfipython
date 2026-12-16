@@ -171,6 +171,16 @@ def TrackstersProducer(*args, **kwargs):
       miniBatchSize = cms.untracked.int32(64),
       type = cms.string('TracksterInferenceByPFN')
     ),
+    pluginInferenceAlgoTracksterInferenceByShowerShape = cms.PSet(
+      algo_verbosity = cms.int32(0),
+      mode = cms.string('em'),
+      onnxModelPath = cms.string('RecoTICL/Inference/data/showerShapePID/shapePID_v1.onnx'),
+      inputNames = cms.vstring('input'),
+      outputNames = cms.vstring('em'),
+      minEnergy = cms.double(1),
+      doPID = cms.int32(1),
+      type = cms.string('TracksterInferenceByShowerShape')
+    ),
     mightGet = cms.optional.untracked.vstring
   )
   for a in args:
