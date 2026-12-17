@@ -3,8 +3,8 @@ import FWCore.ParameterSet.Config as cms
 def HGCalCellOffsetTester(*args, **kwargs):
   mod = cms.EDAnalyzer('HGCalCellOffsetTester',
     waferSize = cms.double(167.4408),
-    waferType = cms.int32(0),
-    cellPlacementIndex = cms.int32(11),
+    waferType = cms.int32(1),
+    cellPlacementIndex = cms.int32(0),
     cellType = cms.int32(0),
     mouseBiteCut = cms.double(5.834),
     guardRingOffset = cms.double(0.8985),

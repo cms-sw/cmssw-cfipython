@@ -5,6 +5,7 @@ def alpaka_rocm_async_CAHitNtupletAlpakaHIonPhase1(*args, **kwargs):
     pixelRecHitSrc = cms.InputTag('siPixelRecHitsPreSplittingAlpaka'),
     trackerRecHitsSoA = cms.InputTag(''),
     vectorHitsSrc = cms.InputTag('phase2OTVectorHitsSoA'),
+    otRecHitsSoASrc = cms.InputTag('caOTRecHitsSoA'),
     hitMask = cms.InputTag(''),
     cellZ0Cut = cms.double(12.5),
     dzdrFact = cms.double(15.199999809265137),
@@ -296,8 +297,8 @@ def alpaka_rocm_async_CAHitNtupletAlpakaHIonPhase1(*args, **kwargs):
     fillStatistics = cms.bool(False),
     minHitsPerNtuplet = cms.uint32(4),
     minHitsForSharingCut = cms.uint32(10),
-    fitNas4 = cms.bool(False),
     useRiemannFit = cms.bool(False),
+    useFitCorrections = cms.bool(False),
     doSharedHitCut = cms.bool(True),
     dupPassThrough = cms.bool(False),
     useSimpleTripletCleaner = cms.bool(True),
@@ -311,6 +312,8 @@ def alpaka_rocm_async_CAHitNtupletAlpakaHIonPhase1(*args, **kwargs):
     useExactAllocations = cms.bool(False),
     fastDupNSigma2 = cms.double(5),
     iterationName = cms.string('promptHighPt'),
+    fastDupMaxChi2ForLengthFirst = cms.double(3),
+    fastDupMinHitsToKeepApart = cms.int32(7),
     trackQualityCuts = cms.PSet(
       chi2MaxPt = cms.double(10),
       chi2Coeff = cms.vdouble(

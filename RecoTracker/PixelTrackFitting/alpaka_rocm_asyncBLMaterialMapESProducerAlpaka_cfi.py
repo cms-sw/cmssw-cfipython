@@ -1,0 +1,5 @@
+import FWCore.ParameterSet.Config as cms
+
+from .alpaka_rocm_async_BLMaterialMapESProducerAlpaka import alpaka_rocm_async_BLMaterialMapESProducerAlpaka
+
+alpaka_rocm_asyncBLMaterialMapESProducerAlpaka = alpaka_rocm_async_BLMaterialMapESProducerAlpaka()

@@ -1,0 +1,5 @@
+import FWCore.ParameterSet.Config as cms
+
+from .alpaka_cuda_async_BLBFieldMapESProducerAlpaka import alpaka_cuda_async_BLBFieldMapESProducerAlpaka
+
+alpaka_cuda_asyncBLBFieldMapESProducerAlpaka = alpaka_cuda_async_BLBFieldMapESProducerAlpaka()
