@@ -1,0 +1,5 @@
+import FWCore.ParameterSet.Config as cms
+
+from .alpaka_rocm_async_DumpSerialiserTypes import alpaka_rocm_async_DumpSerialiserTypes
+
+alpaka_rocm_asyncDumpSerialiserTypes = alpaka_rocm_async_DumpSerialiserTypes()
