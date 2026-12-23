@@ -18,6 +18,7 @@ def TimeoutRNTupleTempOutputModule(*args, **kwargs):
     mergeJob = cms.untracked.bool(False),
     compactEventAuxiliary = cms.untracked.bool(False),
     overrideInputFileSplitLevels = cms.untracked.bool(False),
+    overrideInputFileFieldStorage = cms.untracked.bool(False),
     writeStatusFile = cms.untracked.bool(False),
     dropMetaData = cms.untracked.string(''),
     overrideGUID = cms.untracked.string(''),
